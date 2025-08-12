@@ -1,0 +1,3902 @@
+[
+  {
+    "id": "trid-2312837-v7",
+    "law": "TRID",
+    "stem": "Knowledge Check: Which of the following is true regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "respa-2595799",
+    "law": "RESPA",
+    "stem": "Regarding What does RESPA Section 10 cover?,",
+    "choices": [
+      "APR accuracy tests",
+      "Escrow account limits and statements",
+      "CIP procedures",
+      "HMDA lobby notice"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "tila-9357171-v80",
+    "law": "TILA",
+    "stem": "Exam Tip: Under federal law, what applies to What does APR represent?",
+    "choices": [
+      "Note rate only",
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only"
+    ],
+    "answerIndex": 1,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "glba-5724103",
+    "law": "GLBA",
+    "stem": "For exam purposes, remember that GLBA requires institutions to: \u2014 which is correct?",
+    "choices": [
+      "Publish rates weekly",
+      "Submit HMDA quarterly",
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "respa-7887894-v47",
+    "law": "RESPA",
+    "stem": "Knowledge Check: For exam purposes, remember that What does RESPA Section 10 cover? \u2014 which is correct?",
+    "choices": [
+      "HMDA lobby notice",
+      "CIP procedures",
+      "Escrow account limits and statements",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "respa-6110035",
+    "law": "RESPA",
+    "stem": "Under federal law, what applies to What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Notice of Right to Cancel",
+      "CHARM booklet",
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Annual Escrow Statement"
+    ],
+    "answerIndex": 2,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "tila-1392813",
+    "law": "TILA",
+    "stem": "Under federal law, what applies to What do HOEPA rules protect?",
+    "choices": [
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "atr/qm-5042515-v105",
+    "law": "ATR/QM",
+    "stem": "Exam Tip: Select the accurate statement about ATR generally requires lenders to:",
+    "choices": [
+      "Guarantee lowest rate",
+      "Provide LE in one day",
+      "Verify and document eight underwriting factors",
+      "Exclude DTI"
+    ],
+    "answerIndex": 2,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "trid-475703",
+    "law": "TRID",
+    "stem": "Select the accurate statement about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-4518243",
+    "law": "TRID",
+    "stem": "For exam purposes, remember that When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received? \u2014 which is correct?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "ecoa-7462018-v52",
+    "law": "ECOA",
+    "stem": "Knowledge Check: Regarding Which law prohibits discrimination in any aspect of a credit transaction?,",
+    "choices": [
+      "ECOA (Reg B)",
+      "GLBA",
+      "TILA",
+      "RESPA"
+    ],
+    "answerIndex": 0,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "patriot-9842512",
+    "law": "PATRIOT",
+    "stem": "For exam purposes, remember that CIP primarily requires lenders to: \u2014 which is correct?",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "fair housing-6792550-v133",
+    "law": "FAIR HOUSING",
+    "stem": "Reg Review: Steering based on protected class is illegal.",
+    "choices": [
+      "Only illegal for rentals",
+      "True",
+      "False",
+      "Allowed with disclosure"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "tsr/map-3999292",
+    "law": "TSR/MAP",
+    "stem": "Select the accurate statement about The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks",
+      "Controls escrow cushions",
+      "Defines AfBA disclosures"
+    ],
+    "answerIndex": 1,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "tsr/map-4712245-v114",
+    "law": "TSR/MAP",
+    "stem": "Reminder: What is/are the correct requirement(s) regarding The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks",
+      "Defines AfBA disclosures",
+      "Controls escrow cushions"
+    ],
+    "answerIndex": 1,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "trid-1798521",
+    "law": "TRID",
+    "stem": "Regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?,",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "ecoa-6757200-v62",
+    "law": "ECOA",
+    "stem": "Knowledge Check: Under federal law, what applies to Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "After closing",
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "Not required for first liens",
+      "Only upon written request"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "ecoa-3884082",
+    "law": "ECOA",
+    "stem": "For exam purposes, remember that Which law prohibits discrimination in any aspect of a credit transaction? \u2014 which is correct?",
+    "choices": [
+      "GLBA",
+      "ECOA (Reg B)",
+      "TILA",
+      "RESPA"
+    ],
+    "answerIndex": 1,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "respa-1432027-v43",
+    "law": "RESPA",
+    "stem": "Reg Review: Which of the following is true regarding What does RESPA Section 10 cover?",
+    "choices": [
+      "APR accuracy tests",
+      "CIP procedures",
+      "HMDA lobby notice",
+      "Escrow account limits and statements"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "ecoa-6071518",
+    "law": "ECOA",
+    "stem": "Which of the following is true regarding Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "ECOA (Reg B)",
+      "RESPA",
+      "TILA",
+      "GLBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "respa-275232-v24",
+    "law": "RESPA",
+    "stem": "Reminder: What is/are the correct requirement(s) regarding What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "map-6352755",
+    "law": "MAP",
+    "stem": "Select the accurate statement about Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising"
+    ],
+    "answerIndex": 3,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "respa-8114586",
+    "law": "RESPA",
+    "stem": "Which of the following is true regarding When is the initial escrow account statement generally due?",
+    "choices": [
+      "At closing",
+      "Within 45 days of establishing the escrow account",
+      "3 business days after application",
+      "One year after closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "map-6352755-v123",
+    "law": "MAP",
+    "stem": "Reg Review: Select the accurate statement about Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising"
+    ],
+    "answerIndex": 3,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "respa-3430941-v161",
+    "law": "RESPA",
+    "stem": "Compliance Check: Under federal law, what applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "map-275325-v122",
+    "law": "MAP",
+    "stem": "Knowledge Check: Under federal law, what applies to Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Sharing NPPI with affiliates",
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments"
+    ],
+    "answerIndex": 2,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "respa-5925512",
+    "law": "RESPA",
+    "stem": "What is/are the correct requirement(s) regarding When is the initial escrow account statement generally due?",
+    "choices": [
+      "3 business days after application",
+      "One year after closing",
+      "At closing",
+      "Within 45 days of establishing the escrow account"
+    ],
+    "answerIndex": 3,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "hmda-9658915",
+    "law": "HMDA",
+    "stem": "Under federal law, what applies to What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 1,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "tila-1392813-v92",
+    "law": "TILA",
+    "stem": "Knowledge Check: Under federal law, what applies to What do HOEPA rules protect?",
+    "choices": [
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "respa-3933995",
+    "law": "RESPA",
+    "stem": "Select the accurate statement about What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Annual Escrow Statement",
+      "CHARM booklet",
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Notice of Right to Cancel"
+    ],
+    "answerIndex": 2,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "e-sign-7367042",
+    "law": "E-SIGN",
+    "stem": "Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "True",
+      "False",
+      "Only if they opt out",
+      "Only for ARMs"
+    ],
+    "answerIndex": 0,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "tila-9357171",
+    "law": "TILA",
+    "stem": "Under federal law, what applies to What does APR represent?",
+    "choices": [
+      "Note rate only",
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only"
+    ],
+    "answerIndex": 1,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tsr/map-1968212",
+    "law": "TSR/MAP",
+    "stem": "Under federal law, what applies to The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Controls escrow cushions",
+      "Defines AfBA disclosures",
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks"
+    ],
+    "answerIndex": 3,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "glba-3810809",
+    "law": "GLBA",
+    "stem": "Regarding GLBA requires institutions to:,",
+    "choices": [
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information",
+      "Publish rates weekly",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "tila-1455211-v86",
+    "law": "TILA",
+    "stem": "Compliance Check: Under federal law, what applies to How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "7 calendar days",
+      "15 business days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "tsr/map-7835138",
+    "law": "TSR/MAP",
+    "stem": "For exam purposes, remember that The Telemarketing Sales Rule primarily: \u2014 which is correct?",
+    "choices": [
+      "Sets APR tolerances",
+      "Controls escrow cushions",
+      "Defines AfBA disclosures",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks"
+    ],
+    "answerIndex": 3,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "ecoa-6618299-v64",
+    "law": "ECOA",
+    "stem": "Reminder: Regarding Under the Valuations Rule, copies of appraisals and valuations must be provided:,",
+    "choices": [
+      "Only upon written request",
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "After closing",
+      "Not required for first liens"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "trid-5739645",
+    "law": "TRID",
+    "stem": "Which of the following is true regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-5141523-v139",
+    "law": "TRID",
+    "stem": "Reminder: Regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?,",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "tila-8939529",
+    "law": "TILA",
+    "stem": "What is/are the correct requirement(s) regarding How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "7 calendar days",
+      "15 business days",
+      "No rescission",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "trid-4518243-v140",
+    "law": "TRID",
+    "stem": "Exam Tip: For exam purposes, remember that When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received? \u2014 which is correct?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "patriot-4883348",
+    "law": "PATRIOT",
+    "stem": "Select the accurate statement about CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "trid-4190931-v141",
+    "law": "TRID",
+    "stem": "Compliance Check: What is/are the correct requirement(s) regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "3 business days",
+      "No timing rule",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-2437994-v14",
+    "law": "TRID",
+    "stem": "Reminder: Under federal law, what applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "tila-9862038",
+    "law": "TILA",
+    "stem": "What is/are the correct requirement(s) regarding What does APR represent?",
+    "choices": [
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Yearly cost of credit including certain fees",
+      "Note rate only"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-1999001",
+    "law": "TILA",
+    "stem": "Select the accurate statement about How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "No rescission",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "map-8333234",
+    "law": "MAP",
+    "stem": "Regarding Reg N (MAP Rule) prohibits:,",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "trid-9444125-v156",
+    "law": "TRID",
+    "stem": "Compliance Check: Select the accurate statement about What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "trid-7596857-v12",
+    "law": "TRID",
+    "stem": "Knowledge Check: What is/are the correct requirement(s) regarding Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-3430941",
+    "law": "RESPA",
+    "stem": "Under federal law, what applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "tila-7795520-v85",
+    "law": "TILA",
+    "stem": "Exam Tip: Which of the following is true regarding How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "3 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "hmda-6907153-v77",
+    "law": "HMDA",
+    "stem": "Knowledge Check: For exam purposes, remember that If an in\u2011person applicant declines demographics, how should data be collected? \u2014 which is correct?",
+    "choices": [
+      "By mail only",
+      "By visual observation or surname",
+      "After closing",
+      "Do not collect"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "trid-1572357-v20",
+    "law": "TRID",
+    "stem": "Exam Tip: Under federal law, what applies to What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "LE has been issued"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tila-9862038-v78",
+    "law": "TILA",
+    "stem": "Reg Review: What is/are the correct requirement(s) regarding What does APR represent?",
+    "choices": [
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Yearly cost of credit including certain fees",
+      "Note rate only"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "hmda-2494556-v67",
+    "law": "HMDA",
+    "stem": "Knowledge Check: Which of the following is true regarding What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "ecoa-5368494",
+    "law": "ECOA",
+    "stem": "Select the accurate statement about Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "hmda-1471878",
+    "law": "HMDA",
+    "stem": "Which of the following is true regarding If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "After closing",
+      "Do not collect",
+      "By mail only",
+      "By visual observation or surname"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "ecoa-3884082-v53",
+    "law": "ECOA",
+    "stem": "Reg Review: For exam purposes, remember that Which law prohibits discrimination in any aspect of a credit transaction? \u2014 which is correct?",
+    "choices": [
+      "GLBA",
+      "ECOA (Reg B)",
+      "TILA",
+      "RESPA"
+    ],
+    "answerIndex": 1,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "trid-4518243-v5",
+    "law": "TRID",
+    "stem": "Exam Tip: For exam purposes, remember that When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received? \u2014 which is correct?",
+    "choices": [
+      "Within 1 business day",
+      "At least 3 days before closing",
+      "At least 7 business days before closing",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-4190931",
+    "law": "TRID",
+    "stem": "What is/are the correct requirement(s) regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "3 business days",
+      "No timing rule",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-9444125-v21",
+    "law": "TRID",
+    "stem": "Compliance Check: Select the accurate statement about What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tila-8857556-v82",
+    "law": "TILA",
+    "stem": "Knowledge Check: Regarding What does APR represent?,",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Note rate only",
+      "Discount points only",
+      "Total finance charge in dollars"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "patriot-4883348-v129",
+    "law": "PATRIOT",
+    "stem": "Reminder: Select the accurate statement about CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "tila-1922549",
+    "law": "TILA",
+    "stem": "Which of the following is true regarding What do HOEPA rules protect?",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "High\u2011cost mortgages",
+      "Reverse mortgages only",
+      "Qualified mortgages"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "hmda-7830652-v76",
+    "law": "HMDA",
+    "stem": "Compliance Check: Regarding If an in\u2011person applicant declines demographics, how should data be collected?,",
+    "choices": [
+      "By mail only",
+      "By visual observation or surname",
+      "Do not collect",
+      "After closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "ecoa-7505089",
+    "law": "ECOA",
+    "stem": "What is/are the correct requirement(s) regarding Adverse action notice for a completed application is due within:",
+    "choices": [
+      "60 calendar days",
+      "3 business days",
+      "30 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "tila-799327",
+    "law": "TILA",
+    "stem": "Select the accurate statement about What do HOEPA rules protect?",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Reverse mortgages only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "trid-2312837",
+    "law": "TRID",
+    "stem": "Which of the following is true regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "tsr/map-7470551-v115",
+    "law": "TSR/MAP",
+    "stem": "Exam Tip: Which of the following is true regarding The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Controls escrow cushions",
+      "Defines AfBA disclosures",
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks"
+    ],
+    "answerIndex": 3,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "ecoa-6789415-v58",
+    "law": "ECOA",
+    "stem": "Reg Review: Regarding Adverse action notice for a completed application is due within:,",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "tila-3242269-v99",
+    "law": "TILA",
+    "stem": "Reminder: Select the accurate statement about HPML rules commonly require:",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "tila-9384571-v81",
+    "law": "TILA",
+    "stem": "Compliance Check: Select the accurate statement about What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Note rate only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "map-5384552-v125",
+    "law": "MAP",
+    "stem": "Exam Tip: For exam purposes, remember that Reg N (MAP Rule) prohibits: \u2014 which is correct?",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "ecoa-5221046-v51",
+    "law": "ECOA",
+    "stem": "Compliance Check: Select the accurate statement about Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "GLBA",
+      "TILA",
+      "ECOA (Reg B)",
+      "RESPA"
+    ],
+    "answerIndex": 2,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "tila-992721",
+    "law": "TILA",
+    "stem": "For exam purposes, remember that What does APR represent? \u2014 which is correct?",
+    "choices": [
+      "Discount points only",
+      "Note rate only",
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "hmda-8538663-v70",
+    "law": "HMDA",
+    "stem": "Exam Tip: Regarding What is HMDA\u2019s primary purpose?,",
+    "choices": [
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 1,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-5314335-v71",
+    "law": "HMDA",
+    "stem": "Compliance Check: For exam purposes, remember that What is HMDA\u2019s primary purpose? \u2014 which is correct?",
+    "choices": [
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 0,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-9658915-v68",
+    "law": "HMDA",
+    "stem": "Reg Review: Under federal law, what applies to What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Report mortgage data to identify lending patterns",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 1,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "trid-61123-v158",
+    "law": "TRID",
+    "stem": "Reg Review: For exam purposes, remember that What are the six elements that define an application for TRID timing? \u2014 which is correct?",
+    "choices": [
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "LE has been issued",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, SSN, bank statements, employment history, loan term, property type"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "trid-6564087-v132",
+    "law": "TRID",
+    "stem": "Knowledge Check: Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "True",
+      "False",
+      "Any third-party fee allowed",
+      "Only appraisal fee allowed"
+    ],
+    "answerIndex": 0,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "hmda-6430444-v74",
+    "law": "HMDA",
+    "stem": "Reminder: Under federal law, what applies to If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "By mail only",
+      "Do not collect",
+      "By visual observation or surname",
+      "After closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "tila-1297942-v96",
+    "law": "TILA",
+    "stem": "Compliance Check: What is/are the correct requirement(s) regarding HPML rules commonly require:",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "respa-6023556-v40",
+    "law": "RESPA",
+    "stem": "Exam Tip: Regarding What disclosure is required with referrals to an affiliate?,",
+    "choices": [
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Notice of Right to Cancel",
+      "CHARM booklet",
+      "Annual Escrow Statement"
+    ],
+    "answerIndex": 0,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "trid-5739645-v1",
+    "law": "TRID",
+    "stem": "Compliance Check: Which of the following is true regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "respa-7887894",
+    "law": "RESPA",
+    "stem": "For exam purposes, remember that What does RESPA Section 10 cover? \u2014 which is correct?",
+    "choices": [
+      "HMDA lobby notice",
+      "CIP procedures",
+      "Escrow account limits and statements",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "tsr/map-1968212-v116",
+    "law": "TSR/MAP",
+    "stem": "Compliance Check: Under federal law, what applies to The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Controls escrow cushions",
+      "Defines AfBA disclosures",
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks"
+    ],
+    "answerIndex": 3,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "tila-1999001-v87",
+    "law": "TILA",
+    "stem": "Knowledge Check: Select the accurate statement about How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "No rescission",
+      "3 business days",
+      "7 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "respa-275232-v159",
+    "law": "RESPA",
+    "stem": "Reminder: What is/are the correct requirement(s) regarding What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-1240300",
+    "law": "RESPA",
+    "stem": "Regarding When is the initial escrow account statement generally due?,",
+    "choices": [
+      "3 business days after application",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account",
+      "At closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "map-92334-v121",
+    "law": "MAP",
+    "stem": "Compliance Check: Which of the following is true regarding Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "tila-1922549-v91",
+    "law": "TILA",
+    "stem": "Compliance Check: Which of the following is true regarding What do HOEPA rules protect?",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "High\u2011cost mortgages",
+      "Reverse mortgages only",
+      "Qualified mortgages"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "tila-1067394",
+    "law": "TILA",
+    "stem": "Which of the following is true regarding What does APR represent?",
+    "choices": [
+      "Discount points only",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Yearly cost of credit including certain fees"
+    ],
+    "answerIndex": 3,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "hmda-1471878-v73",
+    "law": "HMDA",
+    "stem": "Reg Review: Which of the following is true regarding If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "After closing",
+      "Do not collect",
+      "By mail only",
+      "By visual observation or surname"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "trid-475703-v3",
+    "law": "TRID",
+    "stem": "Reg Review: Select the accurate statement about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "ecoa-9235373",
+    "law": "ECOA",
+    "stem": "Under federal law, what applies to Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "GLBA",
+      "ECOA (Reg B)",
+      "TILA",
+      "RESPA"
+    ],
+    "answerIndex": 1,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "ecoa-5221046",
+    "law": "ECOA",
+    "stem": "Select the accurate statement about Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "GLBA",
+      "TILA",
+      "ECOA (Reg B)",
+      "RESPA"
+    ],
+    "answerIndex": 2,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "respa-3430941-v26",
+    "law": "RESPA",
+    "stem": "Compliance Check: Under federal law, what applies to What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Negative amortization",
+      "Discrimination in credit"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-1240300-v34",
+    "law": "RESPA",
+    "stem": "Reminder: Regarding When is the initial escrow account statement generally due?,",
+    "choices": [
+      "3 business days after application",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account",
+      "At closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "tila-6173610",
+    "law": "TILA",
+    "stem": "Which of the following is true regarding HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "tila-5001647-v101",
+    "law": "TILA",
+    "stem": "Compliance Check: For exam purposes, remember that HPML rules commonly require: \u2014 which is correct?",
+    "choices": [
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization",
+      "Waiver of ATR",
+      "Prepayment penalties on all loans"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "trid-6797740-v17",
+    "law": "TRID",
+    "stem": "Knowledge Check: For exam purposes, remember that Which change requires a new 3\u2011business\u2011day waiting period? \u2014 which is correct?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "tila-1455211",
+    "law": "TILA",
+    "stem": "Under federal law, what applies to How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "No rescission",
+      "7 calendar days",
+      "15 business days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "ecoa-7462018",
+    "law": "ECOA",
+    "stem": "Regarding Which law prohibits discrimination in any aspect of a credit transaction?,",
+    "choices": [
+      "ECOA (Reg B)",
+      "GLBA",
+      "TILA",
+      "RESPA"
+    ],
+    "answerIndex": 0,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "atr/qm-2878662",
+    "law": "ATR/QM",
+    "stem": "Under federal law, what applies to ATR generally requires lenders to:",
+    "choices": [
+      "Guarantee lowest rate",
+      "Exclude DTI",
+      "Provide LE in one day",
+      "Verify and document eight underwriting factors"
+    ],
+    "answerIndex": 3,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "ecoa-9235373-v50",
+    "law": "ECOA",
+    "stem": "Exam Tip: Under federal law, what applies to Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "GLBA",
+      "ECOA (Reg B)",
+      "TILA",
+      "RESPA"
+    ],
+    "answerIndex": 1,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "trid-2757989",
+    "law": "TRID",
+    "stem": "For exam purposes, remember that How many precise business days before consummation must the Closing Disclosure (CD) be received? \u2014 which is correct?",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "1 business day",
+      "No timing rule"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "glba-6777031-v109",
+    "law": "GLBA",
+    "stem": "Reminder: Which of the following is true regarding GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "trid-3360816-v22",
+    "law": "TRID",
+    "stem": "Knowledge Check: Regarding What are the six elements that define an application for TRID timing?,",
+    "choices": [
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "LE has been issued",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "ecoa-6071518-v49",
+    "law": "ECOA",
+    "stem": "Reminder: Which of the following is true regarding Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "ECOA (Reg B)",
+      "RESPA",
+      "TILA",
+      "GLBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "ecoa-6757200",
+    "law": "ECOA",
+    "stem": "Under federal law, what applies to Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "After closing",
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "Not required for first liens",
+      "Only upon written request"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "ecoa-7798775-v55",
+    "law": "ECOA",
+    "stem": "Exam Tip: Which of the following is true regarding Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "respa-2595799-v46",
+    "law": "RESPA",
+    "stem": "Compliance Check: Regarding What does RESPA Section 10 cover?,",
+    "choices": [
+      "APR accuracy tests",
+      "Escrow account limits and statements",
+      "CIP procedures",
+      "HMDA lobby notice"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "patriot-9584304-v130",
+    "law": "PATRIOT",
+    "stem": "Exam Tip: Regarding CIP primarily requires lenders to:,",
+    "choices": [
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "hmda-9065742",
+    "law": "HMDA",
+    "stem": "Select the accurate statement about If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "By visual observation or surname",
+      "By mail only",
+      "Do not collect",
+      "After closing"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "glba-6738750",
+    "law": "GLBA",
+    "stem": "Under federal law, what applies to GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Offer ARMs only",
+      "Publish rates weekly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "hmda-3281151-v72",
+    "law": "HMDA",
+    "stem": "Knowledge Check: What is/are the correct requirement(s) regarding If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "By visual observation or surname",
+      "After closing",
+      "By mail only",
+      "Do not collect"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "trid-3360816-v157",
+    "law": "TRID",
+    "stem": "Knowledge Check: Regarding What are the six elements that define an application for TRID timing?,",
+    "choices": [
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "LE has been issued",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tila-799327-v93",
+    "law": "TILA",
+    "stem": "Reg Review: Select the accurate statement about What do HOEPA rules protect?",
+    "choices": [
+      "Open\u2011end HELOCs only",
+      "Qualified mortgages",
+      "High\u2011cost mortgages",
+      "Reverse mortgages only"
+    ],
+    "answerIndex": 2,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "glba-6738750-v110",
+    "law": "GLBA",
+    "stem": "Exam Tip: Under federal law, what applies to GLBA requires institutions to:",
+    "choices": [
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Offer ARMs only",
+      "Publish rates weekly"
+    ],
+    "answerIndex": 0,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "tila-797085",
+    "law": "TILA",
+    "stem": "Regarding How long is rescission for a non\u2011purchase refinance of a principal dwelling?,",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "No rescission",
+      "15 business days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "hmda-9065742-v75",
+    "law": "HMDA",
+    "stem": "Exam Tip: Select the accurate statement about If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "By visual observation or surname",
+      "By mail only",
+      "Do not collect",
+      "After closing"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "ecoa-8524618-v65",
+    "law": "ECOA",
+    "stem": "Exam Tip: For exam purposes, remember that Under the Valuations Rule, copies of appraisals and valuations must be provided: \u2014 which is correct?",
+    "choices": [
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "Only upon written request",
+      "After closing",
+      "Not required for first liens"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "respa-8422364",
+    "law": "RESPA",
+    "stem": "Regarding What does Section 8 of RESPA prohibit?,",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "trid-126134-v151",
+    "law": "TRID",
+    "stem": "Compliance Check: Regarding Which change requires a new 3\u2011business\u2011day waiting period?,",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-6797740-v152",
+    "law": "TRID",
+    "stem": "Knowledge Check: For exam purposes, remember that Which change requires a new 3\u2011business\u2011day waiting period? \u2014 which is correct?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "glba-8906287-v108",
+    "law": "GLBA",
+    "stem": "Reg Review: What is/are the correct requirement(s) regarding GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "trid-126134",
+    "law": "TRID",
+    "stem": "Regarding Which change requires a new 3\u2011business\u2011day waiting period?,",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "map-8333234-v124",
+    "law": "MAP",
+    "stem": "Reminder: Regarding Reg N (MAP Rule) prohibits:,",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "tila-992721-v83",
+    "law": "TILA",
+    "stem": "Reg Review: For exam purposes, remember that What does APR represent? \u2014 which is correct?",
+    "choices": [
+      "Discount points only",
+      "Note rate only",
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars"
+    ],
+    "answerIndex": 2,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-4680077-v95",
+    "law": "TILA",
+    "stem": "Exam Tip: For exam purposes, remember that What do HOEPA rules protect? \u2014 which is correct?",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "tila-7389968-v94",
+    "law": "TILA",
+    "stem": "Reminder: Regarding What do HOEPA rules protect?,",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "respa-8114586-v31",
+    "law": "RESPA",
+    "stem": "Compliance Check: Which of the following is true regarding When is the initial escrow account statement generally due?",
+    "choices": [
+      "At closing",
+      "Within 45 days of establishing the escrow account",
+      "3 business days after application",
+      "One year after closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "tila-7389968",
+    "law": "TILA",
+    "stem": "Regarding What do HOEPA rules protect?,",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "trid-4190931-v6",
+    "law": "TRID",
+    "stem": "Compliance Check: What is/are the correct requirement(s) regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "3 business days",
+      "No timing rule",
+      "7 calendar days",
+      "1 business day"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "hmda-1756824-v69",
+    "law": "HMDA",
+    "stem": "Reminder: Select the accurate statement about What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "ecoa-6421451",
+    "law": "ECOA",
+    "stem": "What is/are the correct requirement(s) regarding Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "ECOA (Reg B)",
+      "TILA",
+      "GLBA",
+      "RESPA"
+    ],
+    "answerIndex": 0,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "respa-8013029",
+    "law": "RESPA",
+    "stem": "Under federal law, what applies to When is the initial escrow account statement generally due?",
+    "choices": [
+      "3 business days after application",
+      "At closing",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account"
+    ],
+    "answerIndex": 3,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "trid-9341528-v19",
+    "law": "TRID",
+    "stem": "Reminder: Which of the following is true regarding What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "trid-61123",
+    "law": "TRID",
+    "stem": "For exam purposes, remember that What are the six elements that define an application for TRID timing? \u2014 which is correct?",
+    "choices": [
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "LE has been issued",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, SSN, bank statements, employment history, loan term, property type"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tila-3938202-v90",
+    "law": "TILA",
+    "stem": "Exam Tip: What is/are the correct requirement(s) regarding What do HOEPA rules protect?",
+    "choices": [
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "map-6719854",
+    "law": "MAP",
+    "stem": "What is/are the correct requirement(s) regarding Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Sharing NPPI with affiliates",
+      "Misrepresentations in mortgage advertising",
+      "Servicing transfers",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "patriot-9842512-v131",
+    "law": "PATRIOT",
+    "stem": "Compliance Check: For exam purposes, remember that CIP primarily requires lenders to: \u2014 which is correct?",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "trid-1572357",
+    "law": "TRID",
+    "stem": "Under federal law, what applies to What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "LE has been issued"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "respa-3933995-v39",
+    "law": "RESPA",
+    "stem": "Reminder: Select the accurate statement about What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Annual Escrow Statement",
+      "CHARM booklet",
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Notice of Right to Cancel"
+    ],
+    "answerIndex": 2,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "respa-9002005",
+    "law": "RESPA",
+    "stem": "Under federal law, what applies to What does RESPA Section 10 cover?",
+    "choices": [
+      "CIP procedures",
+      "Escrow account limits and statements",
+      "HMDA lobby notice",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "trid-4232246-v153",
+    "law": "TRID",
+    "stem": "Reg Review: What is/are the correct requirement(s) regarding What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tila-3242269",
+    "law": "TILA",
+    "stem": "Select the accurate statement about HPML rules commonly require:",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "map-5384552",
+    "law": "MAP",
+    "stem": "For exam purposes, remember that Reg N (MAP Rule) prohibits: \u2014 which is correct?",
+    "choices": [
+      "Servicing transfers",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "atr/qm-5042515",
+    "law": "ATR/QM",
+    "stem": "Select the accurate statement about ATR generally requires lenders to:",
+    "choices": [
+      "Guarantee lowest rate",
+      "Provide LE in one day",
+      "Verify and document eight underwriting factors",
+      "Exclude DTI"
+    ],
+    "answerIndex": 2,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "glba-3810809-v112",
+    "law": "GLBA",
+    "stem": "Knowledge Check: Regarding GLBA requires institutions to:,",
+    "choices": [
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information",
+      "Publish rates weekly",
+      "Submit HMDA quarterly"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "trid-6564087",
+    "law": "TRID",
+    "stem": "Only a reasonable credit report fee may be collected before intent to proceed.",
+    "choices": [
+      "True",
+      "False",
+      "Any third-party fee allowed",
+      "Only appraisal fee allowed"
+    ],
+    "answerIndex": 0,
+    "explanation": "Before intent to proceed, generally only a reasonable credit report fee can be collected."
+  },
+  {
+    "id": "respa-6723954-v25",
+    "law": "RESPA",
+    "stem": "Exam Tip: Which of the following is true regarding What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-896214-v42",
+    "law": "RESPA",
+    "stem": "Knowledge Check: What is/are the correct requirement(s) regarding What does RESPA Section 10 cover?",
+    "choices": [
+      "CIP procedures",
+      "HMDA lobby notice",
+      "Escrow account limits and statements",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "ecoa-1023790",
+    "law": "ECOA",
+    "stem": "For exam purposes, remember that Adverse action notice for a completed application is due within: \u2014 which is correct?",
+    "choices": [
+      "10 calendar days",
+      "3 business days",
+      "30 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "trid-2437994",
+    "law": "TRID",
+    "stem": "Under federal law, what applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-9644412",
+    "law": "RESPA",
+    "stem": "Select the accurate statement about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "trid-7341961-v2",
+    "law": "TRID",
+    "stem": "Knowledge Check: Under federal law, what applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-5332505-v8",
+    "law": "TRID",
+    "stem": "Reg Review: Under federal law, what applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "7 calendar days",
+      "1 business day",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "tila-8939529-v84",
+    "law": "TILA",
+    "stem": "Reminder: What is/are the correct requirement(s) regarding How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "7 calendar days",
+      "15 business days",
+      "No rescission",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "trid-9206183-v144",
+    "law": "TRID",
+    "stem": "Reminder: Select the accurate statement about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-9206183",
+    "law": "TRID",
+    "stem": "Select the accurate statement about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-3133093-v148",
+    "law": "TRID",
+    "stem": "Reg Review: Which of the following is true regarding Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-9341528",
+    "law": "TRID",
+    "stem": "Which of the following is true regarding What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tsr/map-6910707-v118",
+    "law": "TSR/MAP",
+    "stem": "Reg Review: Regarding The Telemarketing Sales Rule primarily:,",
+    "choices": [
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks",
+      "Defines AfBA disclosures",
+      "Controls escrow cushions",
+      "Sets APR tolerances"
+    ],
+    "answerIndex": 0,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "tsr/map-6910707",
+    "law": "TSR/MAP",
+    "stem": "Regarding The Telemarketing Sales Rule primarily:,",
+    "choices": [
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks",
+      "Defines AfBA disclosures",
+      "Controls escrow cushions",
+      "Sets APR tolerances"
+    ],
+    "answerIndex": 0,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "tila-797085-v88",
+    "law": "TILA",
+    "stem": "Reg Review: Regarding How long is rescission for a non\u2011purchase refinance of a principal dwelling?,",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "No rescission",
+      "15 business days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "glba-8906287",
+    "law": "GLBA",
+    "stem": "What is/are the correct requirement(s) regarding GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Offer ARMs only",
+      "Provide privacy notices and safeguard customer information"
+    ],
+    "answerIndex": 3,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "ecoa-6951812-v61",
+    "law": "ECOA",
+    "stem": "Compliance Check: Which of the following is true regarding Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "After closing",
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "Only upon written request",
+      "Not required for first liens"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "patriot-3426120",
+    "law": "PATRIOT",
+    "stem": "Which of the following is true regarding CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "trid-9206183-v9",
+    "law": "TRID",
+    "stem": "Reminder: Select the accurate statement about How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "atr/qm-3141294-v102",
+    "law": "ATR/QM",
+    "stem": "Knowledge Check: What is/are the correct requirement(s) regarding ATR generally requires lenders to:",
+    "choices": [
+      "Verify and document eight underwriting factors",
+      "Exclude DTI",
+      "Provide LE in one day",
+      "Guarantee lowest rate"
+    ],
+    "answerIndex": 0,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "tila-6768916-v98",
+    "law": "TILA",
+    "stem": "Reg Review: Under federal law, what applies to HPML rules commonly require:",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Waiver of ATR",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "patriot-6665736-v126",
+    "law": "PATRIOT",
+    "stem": "Compliance Check: What is/are the correct requirement(s) regarding CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Set points and fees limits",
+      "Disclose AfBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "glba-6777031",
+    "law": "GLBA",
+    "stem": "Which of the following is true regarding GLBA requires institutions to:",
+    "choices": [
+      "Submit HMDA quarterly",
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "patriot-9584304",
+    "law": "PATRIOT",
+    "stem": "Regarding CIP primarily requires lenders to:,",
+    "choices": [
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "tila-6768916",
+    "law": "TILA",
+    "stem": "Under federal law, what applies to HPML rules commonly require:",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Waiver of ATR",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "tila-7795520",
+    "law": "TILA",
+    "stem": "Which of the following is true regarding How long is rescission for a non\u2011purchase refinance of a principal dwelling?",
+    "choices": [
+      "15 business days",
+      "3 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "map-275325",
+    "law": "MAP",
+    "stem": "Under federal law, what applies to Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Servicing transfers",
+      "Sharing NPPI with affiliates",
+      "Misrepresentations in mortgage advertising",
+      "ARM adjustments"
+    ],
+    "answerIndex": 2,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "map-92334",
+    "law": "MAP",
+    "stem": "Which of the following is true regarding Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "ARM adjustments",
+      "Misrepresentations in mortgage advertising",
+      "Sharing NPPI with affiliates",
+      "Servicing transfers"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "atr/qm-9291810-v103",
+    "law": "ATR/QM",
+    "stem": "Reg Review: Which of the following is true regarding ATR generally requires lenders to:",
+    "choices": [
+      "Provide LE in one day",
+      "Guarantee lowest rate",
+      "Verify and document eight underwriting factors",
+      "Exclude DTI"
+    ],
+    "answerIndex": 2,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "tsr/map-3999292-v117",
+    "law": "TSR/MAP",
+    "stem": "Knowledge Check: Select the accurate statement about The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks",
+      "Controls escrow cushions",
+      "Defines AfBA disclosures"
+    ],
+    "answerIndex": 1,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "respa-9002005-v44",
+    "law": "RESPA",
+    "stem": "Reminder: Under federal law, what applies to What does RESPA Section 10 cover?",
+    "choices": [
+      "CIP procedures",
+      "Escrow account limits and statements",
+      "HMDA lobby notice",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "tsr/map-7835138-v119",
+    "law": "TSR/MAP",
+    "stem": "Reminder: For exam purposes, remember that The Telemarketing Sales Rule primarily: \u2014 which is correct?",
+    "choices": [
+      "Sets APR tolerances",
+      "Controls escrow cushions",
+      "Defines AfBA disclosures",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks"
+    ],
+    "answerIndex": 3,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "respa-6023556",
+    "law": "RESPA",
+    "stem": "Regarding What disclosure is required with referrals to an affiliate?,",
+    "choices": [
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Notice of Right to Cancel",
+      "CHARM booklet",
+      "Annual Escrow Statement"
+    ],
+    "answerIndex": 0,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "hmda-7830652",
+    "law": "HMDA",
+    "stem": "Regarding If an in\u2011person applicant declines demographics, how should data be collected?,",
+    "choices": [
+      "By mail only",
+      "By visual observation or surname",
+      "Do not collect",
+      "After closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "ecoa-5368494-v57",
+    "law": "ECOA",
+    "stem": "Knowledge Check: Select the accurate statement about Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "respa-6120809-v37",
+    "law": "RESPA",
+    "stem": "Knowledge Check: Which of the following is true regarding What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Annual Escrow Statement",
+      "CHARM booklet",
+      "Notice of Right to Cancel"
+    ],
+    "answerIndex": 0,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "trid-6378149-v150",
+    "law": "TRID",
+    "stem": "Exam Tip: Select the accurate statement about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-1572357-v155",
+    "law": "TRID",
+    "stem": "Exam Tip: Under federal law, what applies to What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "LE has been issued"
+    ],
+    "answerIndex": 2,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "tila-2696188-v89",
+    "law": "TILA",
+    "stem": "Reminder: For exam purposes, remember that How long is rescission for a non\u2011purchase refinance of a principal dwelling? \u2014 which is correct?",
+    "choices": [
+      "15 business days",
+      "3 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  },
+  {
+    "id": "respa-1821354-v36",
+    "law": "RESPA",
+    "stem": "Compliance Check: What is/are the correct requirement(s) regarding What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Notice of Right to Cancel",
+      "CHARM booklet",
+      "Annual Escrow Statement",
+      "Affiliated Business Arrangement (AfBA) disclosure"
+    ],
+    "answerIndex": 3,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "trid-61123-v23",
+    "law": "TRID",
+    "stem": "Reg Review: For exam purposes, remember that What are the six elements that define an application for TRID timing? \u2014 which is correct?",
+    "choices": [
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "LE has been issued",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, SSN, bank statements, employment history, loan term, property type"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "trid-2437994-v149",
+    "law": "TRID",
+    "stem": "Reminder: Under federal law, what applies to Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Seller credit correction",
+      "Borrower name typo",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "atr/qm-5007964-v106",
+    "law": "ATR/QM",
+    "stem": "Compliance Check: Regarding ATR generally requires lenders to:,",
+    "choices": [
+      "Exclude DTI",
+      "Verify and document eight underwriting factors",
+      "Guarantee lowest rate",
+      "Provide LE in one day"
+    ],
+    "answerIndex": 1,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "respa-1432027",
+    "law": "RESPA",
+    "stem": "Which of the following is true regarding What does RESPA Section 10 cover?",
+    "choices": [
+      "APR accuracy tests",
+      "CIP procedures",
+      "HMDA lobby notice",
+      "Escrow account limits and statements"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "trid-5332505-v143",
+    "law": "TRID",
+    "stem": "Reg Review: Under federal law, what applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "7 calendar days",
+      "1 business day",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-7341961",
+    "law": "TRID",
+    "stem": "Under federal law, what applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "ecoa-8524618",
+    "law": "ECOA",
+    "stem": "For exam purposes, remember that Under the Valuations Rule, copies of appraisals and valuations must be provided: \u2014 which is correct?",
+    "choices": [
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "Only upon written request",
+      "After closing",
+      "Not required for first liens"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "trid-7341961-v137",
+    "law": "TRID",
+    "stem": "Knowledge Check: Under federal law, what applies to When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "trid-9341528-v154",
+    "law": "TRID",
+    "stem": "Reminder: Which of the following is true regarding What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "trid-4232246",
+    "law": "TRID",
+    "stem": "What is/are the correct requirement(s) regarding What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "ecoa-1023790-v59",
+    "law": "ECOA",
+    "stem": "Reminder: For exam purposes, remember that Adverse action notice for a completed application is due within: \u2014 which is correct?",
+    "choices": [
+      "10 calendar days",
+      "3 business days",
+      "30 calendar days",
+      "60 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "respa-808948",
+    "law": "RESPA",
+    "stem": "For exam purposes, remember that What disclosure is required with referrals to an affiliate? \u2014 which is correct?",
+    "choices": [
+      "Annual Escrow Statement",
+      "Notice of Right to Cancel",
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "CHARM booklet"
+    ],
+    "answerIndex": 2,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "ecoa-6828320-v56",
+    "law": "ECOA",
+    "stem": "Compliance Check: Under federal law, what applies to Adverse action notice for a completed application is due within:",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "ecoa-6236181",
+    "law": "ECOA",
+    "stem": "What is/are the correct requirement(s) regarding Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "Only upon written request",
+      "Not required for first liens",
+      "After closing",
+      "Automatically, promptly upon completion and at least 3 days before consummation"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "tila-4680077",
+    "law": "TILA",
+    "stem": "For exam purposes, remember that What do HOEPA rules protect? \u2014 which is correct?",
+    "choices": [
+      "Reverse mortgages only",
+      "High\u2011cost mortgages",
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "trid-9444125",
+    "law": "TRID",
+    "stem": "Select the accurate statement about What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "ecoa-6789415",
+    "law": "ECOA",
+    "stem": "Regarding Adverse action notice for a completed application is due within:,",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "hmda-5314335",
+    "law": "HMDA",
+    "stem": "For exam purposes, remember that What is HMDA\u2019s primary purpose? \u2014 which is correct?",
+    "choices": [
+      "Report mortgage data to identify lending patterns",
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 0,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "trid-5141523",
+    "law": "TRID",
+    "stem": "Regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?,",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "respa-1821354",
+    "law": "RESPA",
+    "stem": "What is/are the correct requirement(s) regarding What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Notice of Right to Cancel",
+      "CHARM booklet",
+      "Annual Escrow Statement",
+      "Affiliated Business Arrangement (AfBA) disclosure"
+    ],
+    "answerIndex": 3,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "atr/qm-2878662-v104",
+    "law": "ATR/QM",
+    "stem": "Reminder: Under federal law, what applies to ATR generally requires lenders to:",
+    "choices": [
+      "Guarantee lowest rate",
+      "Exclude DTI",
+      "Provide LE in one day",
+      "Verify and document eight underwriting factors"
+    ],
+    "answerIndex": 3,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "trid-5141523-v4",
+    "law": "TRID",
+    "stem": "Reminder: Regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?,",
+    "choices": [
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "respa-5925512-v30",
+    "law": "RESPA",
+    "stem": "Exam Tip: What is/are the correct requirement(s) regarding When is the initial escrow account statement generally due?",
+    "choices": [
+      "3 business days after application",
+      "One year after closing",
+      "At closing",
+      "Within 45 days of establishing the escrow account"
+    ],
+    "answerIndex": 3,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "respa-6723954",
+    "law": "RESPA",
+    "stem": "Which of the following is true regarding What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-6110035-v38",
+    "law": "RESPA",
+    "stem": "Reg Review: Under federal law, what applies to What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Notice of Right to Cancel",
+      "CHARM booklet",
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Annual Escrow Statement"
+    ],
+    "answerIndex": 2,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "ecoa-7798775",
+    "law": "ECOA",
+    "stem": "Which of the following is true regarding Adverse action notice for a completed application is due within:",
+    "choices": [
+      "30 calendar days",
+      "10 calendar days",
+      "3 business days",
+      "60 calendar days"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "trid-126134-v16",
+    "law": "TRID",
+    "stem": "Compliance Check: Regarding Which change requires a new 3\u2011business\u2011day waiting period?,",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Change in insurance carrier",
+      "Seller credit correction",
+      "Borrower name typo"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "tila-1297942",
+    "law": "TILA",
+    "stem": "What is/are the correct requirement(s) regarding HPML rules commonly require:",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Negative amortization",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "hmda-3281151",
+    "law": "HMDA",
+    "stem": "What is/are the correct requirement(s) regarding If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "By visual observation or surname",
+      "After closing",
+      "By mail only",
+      "Do not collect"
+    ],
+    "answerIndex": 0,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "respa-6723954-v160",
+    "law": "RESPA",
+    "stem": "Exam Tip: Which of the following is true regarding What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-4400068",
+    "law": "RESPA",
+    "stem": "Select the accurate statement about What does RESPA Section 10 cover?",
+    "choices": [
+      "Escrow account limits and statements",
+      "HMDA lobby notice",
+      "CIP procedures",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 0,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "atr/qm-9291810",
+    "law": "ATR/QM",
+    "stem": "Which of the following is true regarding ATR generally requires lenders to:",
+    "choices": [
+      "Provide LE in one day",
+      "Guarantee lowest rate",
+      "Verify and document eight underwriting factors",
+      "Exclude DTI"
+    ],
+    "answerIndex": 2,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "hmda-4554403",
+    "law": "HMDA",
+    "stem": "What is/are the correct requirement(s) regarding What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "hmda-6907153",
+    "law": "HMDA",
+    "stem": "For exam purposes, remember that If an in\u2011person applicant declines demographics, how should data be collected? \u2014 which is correct?",
+    "choices": [
+      "By mail only",
+      "By visual observation or surname",
+      "After closing",
+      "Do not collect"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "trid-475703-v138",
+    "law": "TRID",
+    "stem": "Reg Review: Select the accurate statement about When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 3 days before closing",
+      "Within 3 business days",
+      "Within 1 business day",
+      "At least 7 business days before closing"
+    ],
+    "answerIndex": 1,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "ecoa-3946201-v63",
+    "law": "ECOA",
+    "stem": "Reg Review: Select the accurate statement about Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "After closing",
+      "Only upon written request",
+      "Not required for first liens",
+      "Automatically, promptly upon completion and at least 3 days before consummation"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "respa-275232",
+    "law": "RESPA",
+    "stem": "What is/are the correct requirement(s) regarding What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "ecoa-6951812",
+    "law": "ECOA",
+    "stem": "Which of the following is true regarding Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "After closing",
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "Only upon written request",
+      "Not required for first liens"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "patriot-6665736",
+    "law": "PATRIOT",
+    "stem": "What is/are the correct requirement(s) regarding CIP primarily requires lenders to:",
+    "choices": [
+      "Verify identity of applicants to deter money laundering",
+      "Provide credit score disclosure",
+      "Set points and fees limits",
+      "Disclose AfBA"
+    ],
+    "answerIndex": 0,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "tila-9384571",
+    "law": "TILA",
+    "stem": "Select the accurate statement about What does APR represent?",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Total finance charge in dollars",
+      "Discount points only",
+      "Note rate only"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "trid-7596857-v147",
+    "law": "TRID",
+    "stem": "Knowledge Check: What is/are the correct requirement(s) regarding Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "respa-9644412-v27",
+    "law": "RESPA",
+    "stem": "Knowledge Check: Select the accurate statement about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "trid-6378149",
+    "law": "TRID",
+    "stem": "Select the accurate statement about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-3956135",
+    "law": "TRID",
+    "stem": "What is/are the correct requirement(s) regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 1 business day",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "respa-3758669-v35",
+    "law": "RESPA",
+    "stem": "Exam Tip: For exam purposes, remember that When is the initial escrow account statement generally due? \u2014 which is correct?",
+    "choices": [
+      "At closing",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account",
+      "3 business days after application"
+    ],
+    "answerIndex": 2,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "respa-2711773",
+    "law": "RESPA",
+    "stem": "Select the accurate statement about When is the initial escrow account statement generally due?",
+    "choices": [
+      "At closing",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account",
+      "3 business days after application"
+    ],
+    "answerIndex": 2,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "tsr/map-7470551",
+    "law": "TSR/MAP",
+    "stem": "Which of the following is true regarding The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Controls escrow cushions",
+      "Defines AfBA disclosures",
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks"
+    ],
+    "answerIndex": 3,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "ecoa-6421451-v48",
+    "law": "ECOA",
+    "stem": "Reg Review: What is/are the correct requirement(s) regarding Which law prohibits discrimination in any aspect of a credit transaction?",
+    "choices": [
+      "ECOA (Reg B)",
+      "TILA",
+      "GLBA",
+      "RESPA"
+    ],
+    "answerIndex": 0,
+    "explanation": "ECOA bars discrimination on protected bases and sets adverse action notice rules."
+  },
+  {
+    "id": "ecoa-3946201",
+    "law": "ECOA",
+    "stem": "Select the accurate statement about Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "After closing",
+      "Only upon written request",
+      "Not required for first liens",
+      "Automatically, promptly upon completion and at least 3 days before consummation"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "glba-4033257-v111",
+    "law": "GLBA",
+    "stem": "Compliance Check: Select the accurate statement about GLBA requires institutions to:",
+    "choices": [
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Offer ARMs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "trid-2312837-v142",
+    "law": "TRID",
+    "stem": "Knowledge Check: Which of the following is true regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "1 business day",
+      "No timing rule",
+      "7 calendar days",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "ecoa-7505089-v54",
+    "law": "ECOA",
+    "stem": "Reminder: What is/are the correct requirement(s) regarding Adverse action notice for a completed application is due within:",
+    "choices": [
+      "60 calendar days",
+      "3 business days",
+      "30 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "trid-5332505",
+    "law": "TRID",
+    "stem": "Under federal law, what applies to How many precise business days before consummation must the Closing Disclosure (CD) be received?",
+    "choices": [
+      "No timing rule",
+      "7 calendar days",
+      "1 business day",
+      "3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "respa-9644412-v162",
+    "law": "RESPA",
+    "stem": "Knowledge Check: Select the accurate statement about What does Section 8 of RESPA prohibit?",
+    "choices": [
+      "Negative amortization",
+      "Prepayment penalties",
+      "Discrimination in credit",
+      "Kickbacks and unearned fees for referrals"
+    ],
+    "answerIndex": 3,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-2711773-v33",
+    "law": "RESPA",
+    "stem": "Reg Review: Select the accurate statement about When is the initial escrow account statement generally due?",
+    "choices": [
+      "At closing",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account",
+      "3 business days after application"
+    ],
+    "answerIndex": 2,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "trid-2757989-v146",
+    "law": "TRID",
+    "stem": "Compliance Check: For exam purposes, remember that How many precise business days before consummation must the Closing Disclosure (CD) be received? \u2014 which is correct?",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "1 business day",
+      "No timing rule"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "atr/qm-2693392",
+    "law": "ATR/QM",
+    "stem": "For exam purposes, remember that ATR generally requires lenders to: \u2014 which is correct?",
+    "choices": [
+      "Guarantee lowest rate",
+      "Provide LE in one day",
+      "Exclude DTI",
+      "Verify and document eight underwriting factors"
+    ],
+    "answerIndex": 3,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "respa-8256827-v29",
+    "law": "RESPA",
+    "stem": "Reminder: For exam purposes, remember that What does Section 8 of RESPA prohibit? \u2014 which is correct?",
+    "choices": [
+      "Discrimination in credit",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-6120809",
+    "law": "RESPA",
+    "stem": "Which of the following is true regarding What disclosure is required with referrals to an affiliate?",
+    "choices": [
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "Annual Escrow Statement",
+      "CHARM booklet",
+      "Notice of Right to Cancel"
+    ],
+    "answerIndex": 0,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "respa-4400068-v45",
+    "law": "RESPA",
+    "stem": "Exam Tip: Select the accurate statement about What does RESPA Section 10 cover?",
+    "choices": [
+      "Escrow account limits and statements",
+      "HMDA lobby notice",
+      "CIP procedures",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 0,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "glba-4033257",
+    "law": "GLBA",
+    "stem": "Select the accurate statement about GLBA requires institutions to:",
+    "choices": [
+      "Publish rates weekly",
+      "Provide privacy notices and safeguard customer information",
+      "Submit HMDA quarterly",
+      "Offer ARMs only"
+    ],
+    "answerIndex": 1,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "respa-3758669",
+    "law": "RESPA",
+    "stem": "For exam purposes, remember that When is the initial escrow account statement generally due? \u2014 which is correct?",
+    "choices": [
+      "At closing",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account",
+      "3 business days after application"
+    ],
+    "answerIndex": 2,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "trid-3956135-v135",
+    "law": "TRID",
+    "stem": "Exam Tip: What is/are the correct requirement(s) regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 1 business day",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "atr/qm-2693392-v107",
+    "law": "ATR/QM",
+    "stem": "Knowledge Check: For exam purposes, remember that ATR generally requires lenders to: \u2014 which is correct?",
+    "choices": [
+      "Guarantee lowest rate",
+      "Provide LE in one day",
+      "Exclude DTI",
+      "Verify and document eight underwriting factors"
+    ],
+    "answerIndex": 3,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "tila-3017738-v100",
+    "law": "TILA",
+    "stem": "Exam Tip: Regarding HPML rules commonly require:,",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Negative amortization",
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans"
+    ],
+    "answerIndex": 3,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "ecoa-6618299",
+    "law": "ECOA",
+    "stem": "Regarding Under the Valuations Rule, copies of appraisals and valuations must be provided:,",
+    "choices": [
+      "Only upon written request",
+      "Automatically, promptly upon completion and at least 3 days before consummation",
+      "After closing",
+      "Not required for first liens"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "tila-3938202",
+    "law": "TILA",
+    "stem": "What is/are the correct requirement(s) regarding What do HOEPA rules protect?",
+    "choices": [
+      "Qualified mortgages",
+      "Open\u2011end HELOCs only",
+      "Reverse mortgages only",
+      "High\u2011cost mortgages"
+    ],
+    "answerIndex": 3,
+    "explanation": "HOEPA imposes enhanced disclosures and restrictions on high\u2011cost mortgages."
+  },
+  {
+    "id": "respa-808948-v41",
+    "law": "RESPA",
+    "stem": "Compliance Check: For exam purposes, remember that What disclosure is required with referrals to an affiliate? \u2014 which is correct?",
+    "choices": [
+      "Annual Escrow Statement",
+      "Notice of Right to Cancel",
+      "Affiliated Business Arrangement (AfBA) disclosure",
+      "CHARM booklet"
+    ],
+    "answerIndex": 2,
+    "explanation": "RESPA requires AfBA disclosure when referring to a provider with an ownership interest."
+  },
+  {
+    "id": "hmda-1756824",
+    "law": "HMDA",
+    "stem": "Select the accurate statement about What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules"
+    ],
+    "answerIndex": 2,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "respa-896214",
+    "law": "RESPA",
+    "stem": "What is/are the correct requirement(s) regarding What does RESPA Section 10 cover?",
+    "choices": [
+      "CIP procedures",
+      "HMDA lobby notice",
+      "Escrow account limits and statements",
+      "APR accuracy tests"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 10 limits escrow cushions and requires escrow statements."
+  },
+  {
+    "id": "map-6719854-v120",
+    "law": "MAP",
+    "stem": "Exam Tip: What is/are the correct requirement(s) regarding Reg N (MAP Rule) prohibits:",
+    "choices": [
+      "Sharing NPPI with affiliates",
+      "Misrepresentations in mortgage advertising",
+      "Servicing transfers",
+      "ARM adjustments"
+    ],
+    "answerIndex": 1,
+    "explanation": "MAP prohibits deceptive claims in commercial communications about mortgage credit products."
+  },
+  {
+    "id": "tila-5001647",
+    "law": "TILA",
+    "stem": "For exam purposes, remember that HPML rules commonly require: \u2014 which is correct?",
+    "choices": [
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Negative amortization",
+      "Waiver of ATR",
+      "Prepayment penalties on all loans"
+    ],
+    "answerIndex": 0,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "atr/qm-5007964",
+    "law": "ATR/QM",
+    "stem": "Regarding ATR generally requires lenders to:,",
+    "choices": [
+      "Exclude DTI",
+      "Verify and document eight underwriting factors",
+      "Guarantee lowest rate",
+      "Provide LE in one day"
+    ],
+    "answerIndex": 1,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "ecoa-6828320",
+    "law": "ECOA",
+    "stem": "Under federal law, what applies to Adverse action notice for a completed application is due within:",
+    "choices": [
+      "3 business days",
+      "30 calendar days",
+      "60 calendar days",
+      "10 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Reg B requires 30\u2011day notification of action taken on completed applications."
+  },
+  {
+    "id": "trid-1798521-v10",
+    "law": "TRID",
+    "stem": "Exam Tip: Regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?,",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "hmda-2494556",
+    "law": "HMDA",
+    "stem": "Which of the following is true regarding What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "trid-6378149-v15",
+    "law": "TRID",
+    "stem": "Exam Tip: Select the accurate statement about Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-6797740",
+    "law": "TRID",
+    "stem": "For exam purposes, remember that Which change requires a new 3\u2011business\u2011day waiting period? \u2014 which is correct?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "patriot-2505354-v128",
+    "law": "PATRIOT",
+    "stem": "Reg Review: Under federal law, what applies to CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "fair housing-6792550",
+    "law": "FAIR HOUSING",
+    "stem": "Steering based on protected class is illegal.",
+    "choices": [
+      "Only illegal for rentals",
+      "True",
+      "False",
+      "Allowed with disclosure"
+    ],
+    "answerIndex": 1,
+    "explanation": "Steering clients based on protected characteristics violates the Fair Housing Act."
+  },
+  {
+    "id": "trid-5739645-v136",
+    "law": "TRID",
+    "stem": "Compliance Check: Which of the following is true regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "Within 1 business day",
+      "Within 3 business days",
+      "At least 3 days before closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "respa-8256827-v164",
+    "law": "RESPA",
+    "stem": "Reminder: For exam purposes, remember that What does Section 8 of RESPA prohibit? \u2014 which is correct?",
+    "choices": [
+      "Discrimination in credit",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "e-sign-7367042-v134",
+    "law": "E-SIGN",
+    "stem": "Reminder: Consumers must demonstrate ability to access electronic disclosures before e\u2011delivery.",
+    "choices": [
+      "True",
+      "False",
+      "Only if they opt out",
+      "Only for ARMs"
+    ],
+    "answerIndex": 0,
+    "explanation": "E\u2011SIGN requires consent that reasonably demonstrates access to electronic information."
+  },
+  {
+    "id": "respa-8422364-v163",
+    "law": "RESPA",
+    "stem": "Reg Review: Regarding What does Section 8 of RESPA prohibit?,",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "trid-3133093-v13",
+    "law": "TRID",
+    "stem": "Reg Review: Which of the following is true regarding Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-3133093",
+    "law": "TRID",
+    "stem": "Which of the following is true regarding Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction",
+      "Change in insurance carrier"
+    ],
+    "answerIndex": 0,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "trid-4232246-v18",
+    "law": "TRID",
+    "stem": "Reg Review: What is/are the correct requirement(s) regarding What are the six elements that define an application for TRID timing?",
+    "choices": [
+      "Name, income, SSN, property address, estimate of value, loan amount",
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "LE has been issued",
+      "Name, SSN, bank statements, employment history, loan term, property type"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "respa-8422364-v28",
+    "law": "RESPA",
+    "stem": "Reg Review: Regarding What does Section 8 of RESPA prohibit?,",
+    "choices": [
+      "Prepayment penalties",
+      "Kickbacks and unearned fees for referrals",
+      "Discrimination in credit",
+      "Negative amortization"
+    ],
+    "answerIndex": 1,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "respa-8256827",
+    "law": "RESPA",
+    "stem": "For exam purposes, remember that What does Section 8 of RESPA prohibit? \u2014 which is correct?",
+    "choices": [
+      "Discrimination in credit",
+      "Negative amortization",
+      "Kickbacks and unearned fees for referrals",
+      "Prepayment penalties"
+    ],
+    "answerIndex": 2,
+    "explanation": "Section 8 bans giving or receiving a thing of value for referrals and unearned fee splitting."
+  },
+  {
+    "id": "trid-3956135-v0",
+    "law": "TRID",
+    "stem": "Exam Tip: What is/are the correct requirement(s) regarding When must the Loan Estimate (LE) be delivered or placed in the mail after a completed application is received?",
+    "choices": [
+      "At least 7 business days before closing",
+      "At least 3 days before closing",
+      "Within 1 business day",
+      "Within 3 business days"
+    ],
+    "answerIndex": 3,
+    "explanation": "Under TRID, the LE is due within three specific business days of receiving the six application elements."
+  },
+  {
+    "id": "tila-3017738",
+    "law": "TILA",
+    "stem": "Regarding HPML rules commonly require:,",
+    "choices": [
+      "Prepayment penalties on all loans",
+      "Negative amortization",
+      "Waiver of ATR",
+      "Mandatory escrow for taxes/insurance on certain loans"
+    ],
+    "answerIndex": 3,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "patriot-3426120-v127",
+    "law": "PATRIOT",
+    "stem": "Knowledge Check: Which of the following is true regarding CIP primarily requires lenders to:",
+    "choices": [
+      "Disclose AfBA",
+      "Provide credit score disclosure",
+      "Verify identity of applicants to deter money laundering",
+      "Set points and fees limits"
+    ],
+    "answerIndex": 2,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "hmda-6430444",
+    "law": "HMDA",
+    "stem": "Under federal law, what applies to If an in\u2011person applicant declines demographics, how should data be collected?",
+    "choices": [
+      "By mail only",
+      "Do not collect",
+      "By visual observation or surname",
+      "After closing"
+    ],
+    "answerIndex": 2,
+    "explanation": "Reg C requires visual observation or surname for in\u2011person applications when declined."
+  },
+  {
+    "id": "atr/qm-3141294",
+    "law": "ATR/QM",
+    "stem": "What is/are the correct requirement(s) regarding ATR generally requires lenders to:",
+    "choices": [
+      "Verify and document eight underwriting factors",
+      "Exclude DTI",
+      "Provide LE in one day",
+      "Guarantee lowest rate"
+    ],
+    "answerIndex": 0,
+    "explanation": "ATR requires a reasonable, good\u2011faith determination of repayment ability."
+  },
+  {
+    "id": "ecoa-6236181-v60",
+    "law": "ECOA",
+    "stem": "Exam Tip: What is/are the correct requirement(s) regarding Under the Valuations Rule, copies of appraisals and valuations must be provided:",
+    "choices": [
+      "Only upon written request",
+      "Not required for first liens",
+      "After closing",
+      "Automatically, promptly upon completion and at least 3 days before consummation"
+    ],
+    "answerIndex": 3,
+    "explanation": "Reg B requires automatic delivery for first\u2011lien applications."
+  },
+  {
+    "id": "hmda-4554403-v66",
+    "law": "HMDA",
+    "stem": "Compliance Check: What is/are the correct requirement(s) regarding What is HMDA\u2019s primary purpose?",
+    "choices": [
+      "Verify escrow cushions",
+      "Set interest rates",
+      "Enforce do\u2011not\u2011call rules",
+      "Report mortgage data to identify lending patterns"
+    ],
+    "answerIndex": 3,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "patriot-2505354",
+    "law": "PATRIOT",
+    "stem": "Under federal law, what applies to CIP primarily requires lenders to:",
+    "choices": [
+      "Set points and fees limits",
+      "Provide credit score disclosure",
+      "Disclose AfBA",
+      "Verify identity of applicants to deter money laundering"
+    ],
+    "answerIndex": 3,
+    "explanation": "CIP verifies identity (name, DOB, address, ID number) to deter AML/TF."
+  },
+  {
+    "id": "trid-1798521-v145",
+    "law": "TRID",
+    "stem": "Exam Tip: Regarding How many precise business days before consummation must the Closing Disclosure (CD) be received?,",
+    "choices": [
+      "No timing rule",
+      "3 business days",
+      "1 business day",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "trid-3360816",
+    "law": "TRID",
+    "stem": "Regarding What are the six elements that define an application for TRID timing?,",
+    "choices": [
+      "Name, credit score, HOA dues, appraisal fee, title company, rate",
+      "Name, SSN, bank statements, employment history, loan term, property type",
+      "LE has been issued",
+      "Name, income, SSN, property address, estimate of value, loan amount"
+    ],
+    "answerIndex": 3,
+    "explanation": "TRID starts the LE clock when those six elements are obtained."
+  },
+  {
+    "id": "respa-8013029-v32",
+    "law": "RESPA",
+    "stem": "Knowledge Check: Under federal law, what applies to When is the initial escrow account statement generally due?",
+    "choices": [
+      "3 business days after application",
+      "At closing",
+      "One year after closing",
+      "Within 45 days of establishing the escrow account"
+    ],
+    "answerIndex": 3,
+    "explanation": "Servicers must send the initial escrow statement within 45 days of account establishment."
+  },
+  {
+    "id": "tsr/map-4712245",
+    "law": "TSR/MAP",
+    "stem": "What is/are the correct requirement(s) regarding The Telemarketing Sales Rule primarily:",
+    "choices": [
+      "Sets APR tolerances",
+      "Restricts calling hours and requires Do\u2011Not\u2011Call checks",
+      "Defines AfBA disclosures",
+      "Controls escrow cushions"
+    ],
+    "answerIndex": 1,
+    "explanation": "TSR enforces the National Do Not Call Registry and calling\u2011time restrictions."
+  },
+  {
+    "id": "trid-2757989-v11",
+    "law": "TRID",
+    "stem": "Compliance Check: For exam purposes, remember that How many precise business days before consummation must the Closing Disclosure (CD) be received? \u2014 which is correct?",
+    "choices": [
+      "3 business days",
+      "7 calendar days",
+      "1 business day",
+      "No timing rule"
+    ],
+    "answerIndex": 0,
+    "explanation": "TRID requires the borrower receive the CD at least three specific business days before consummation."
+  },
+  {
+    "id": "tila-1067394-v79",
+    "law": "TILA",
+    "stem": "Reminder: Which of the following is true regarding What does APR represent?",
+    "choices": [
+      "Discount points only",
+      "Total finance charge in dollars",
+      "Note rate only",
+      "Yearly cost of credit including certain fees"
+    ],
+    "answerIndex": 3,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "tila-8857556",
+    "law": "TILA",
+    "stem": "Regarding What does APR represent?,",
+    "choices": [
+      "Yearly cost of credit including certain fees",
+      "Note rate only",
+      "Discount points only",
+      "Total finance charge in dollars"
+    ],
+    "answerIndex": 0,
+    "explanation": "APR reflects the annualized cost including the rate plus certain prepaid finance charges."
+  },
+  {
+    "id": "hmda-8538663",
+    "law": "HMDA",
+    "stem": "Regarding What is HMDA\u2019s primary purpose?,",
+    "choices": [
+      "Set interest rates",
+      "Report mortgage data to identify lending patterns",
+      "Enforce do\u2011not\u2011call rules",
+      "Verify escrow cushions"
+    ],
+    "answerIndex": 1,
+    "explanation": "HMDA (Reg C) enables analysis of trends, access, and potential redlining."
+  },
+  {
+    "id": "tila-6173610-v97",
+    "law": "TILA",
+    "stem": "Knowledge Check: Which of the following is true regarding HPML rules commonly require:",
+    "choices": [
+      "Negative amortization",
+      "Prepayment penalties on all loans",
+      "Mandatory escrow for taxes/insurance on certain loans",
+      "Waiver of ATR"
+    ],
+    "answerIndex": 2,
+    "explanation": "HPMLs require escrow and include appraisal\u2011related provisions."
+  },
+  {
+    "id": "trid-7596857",
+    "law": "TRID",
+    "stem": "What is/are the correct requirement(s) regarding Which change requires a new 3\u2011business\u2011day waiting period?",
+    "choices": [
+      "Change in insurance carrier",
+      "APR becomes inaccurate beyond tolerance",
+      "Borrower name typo",
+      "Seller credit correction"
+    ],
+    "answerIndex": 1,
+    "explanation": "A new wait is required if APR is inaccurate, the product changes, or a prepayment penalty is added."
+  },
+  {
+    "id": "glba-5724103-v113",
+    "law": "GLBA",
+    "stem": "Reg Review: For exam purposes, remember that GLBA requires institutions to: \u2014 which is correct?",
+    "choices": [
+      "Publish rates weekly",
+      "Submit HMDA quarterly",
+      "Provide privacy notices and safeguard customer information",
+      "Offer ARMs only"
+    ],
+    "answerIndex": 2,
+    "explanation": "GLBA Privacy and Safeguards Rules protect nonpublic personal information."
+  },
+  {
+    "id": "tila-2696188",
+    "law": "TILA",
+    "stem": "For exam purposes, remember that How long is rescission for a non\u2011purchase refinance of a principal dwelling? \u2014 which is correct?",
+    "choices": [
+      "15 business days",
+      "3 business days",
+      "No rescission",
+      "7 calendar days"
+    ],
+    "answerIndex": 1,
+    "explanation": "Most non\u2011purchase, owner\u2011occupied refinances have a three\u2011business\u2011day rescission period."
+  }
+]
